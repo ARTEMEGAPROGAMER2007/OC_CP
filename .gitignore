@@ -1,0 +1,14 @@
+build/
+out/
+.vs/
+.vscode/
+.idea/
+cmake-build-*/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+dag_input.txt
+dag_plus.txt
+dag_double.txt
